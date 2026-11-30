@@ -56,9 +56,10 @@ I enjoy solving problems, exploring new technologies, and developing projects th
 
 ## 🤝 Connect With Me
 
-- GitHub: [Your GitHub Profile](https://github.com/YOUR-USERNAME)
-- LinkedIn: [Your LinkedIn Profile](YOUR-LINKEDIN-URL)
-- Email: YOUR-EMAIL
+- GitHub: [Your GitHub Profile](https://github.com/Bharath521-gif)
+- LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/bharath-ragavendhar-g-236425350/)
+- Email: gbharathragavendhar@gmail.com
+
 
 ---
 
